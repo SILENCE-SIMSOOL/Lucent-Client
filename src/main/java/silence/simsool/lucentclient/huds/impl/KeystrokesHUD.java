@@ -25,12 +25,12 @@ public class KeystrokesHUD extends LucentHUD {
 
 	@Override
 	public float getPreviewWidth() {
-		return 64 * ((float) UDisplay.getGuiScale() / SkijaRenderer.getStandardGuiScale());
+		return 64 * ((float) UDisplay.getGuiScale() / (SkijaRenderer.devicePixelRatio() * SkijaRenderer.getStandardGuiScale()));
 	}
 
 	@Override
 	public float getPreviewHeight() {
-		return 64 * ((float) UDisplay.getGuiScale() / SkijaRenderer.getStandardGuiScale());
+		return 64 * ((float) UDisplay.getGuiScale() / (SkijaRenderer.devicePixelRatio() * SkijaRenderer.getStandardGuiScale()));
 	}
 
 	@Override

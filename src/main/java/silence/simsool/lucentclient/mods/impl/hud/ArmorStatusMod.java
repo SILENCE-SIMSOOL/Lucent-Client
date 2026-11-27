@@ -15,7 +15,9 @@ public class ArmorStatusMod extends Mod {
 				"lucent.config.lucentclient.armorstatusmod.general.name", "lucent.config.lucentclient.armorstatusmod.general.description",
 				LucentCategory.HUB,
 				"armor, status, durability",
-				LucentClientUtils.getModIcon("armor_status")
+				LucentClientUtils.getModIcon("armor_status"),
+				false,
+				true
 		);
 	}
 

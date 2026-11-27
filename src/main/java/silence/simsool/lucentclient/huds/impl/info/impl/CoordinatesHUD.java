@@ -66,7 +66,7 @@ public class CoordinatesHUD extends LucentHUD {
 		float maxW = 0;
 		for (String line : lines) maxW = Math.max(maxW, mc.font.width(line));
 		if (CoordinatesMod.ShowBackground) maxW += 8;
-		return maxW * ((float) UDisplay.getGuiScale() / SkijaRenderer.getStandardGuiScale());
+		return maxW * ((float) UDisplay.getGuiScale() / (SkijaRenderer.devicePixelRatio() * SkijaRenderer.getStandardGuiScale()));
 	}
 
 	@Override
@@ -74,7 +74,7 @@ public class CoordinatesHUD extends LucentHUD {
 		List<String> lines = getLines(true);
 		float h = lines.size() * 10;
 		if (CoordinatesMod.ShowBackground) h = lines.size() * 9 + 9;
-		return h * ((float) UDisplay.getGuiScale() / SkijaRenderer.getStandardGuiScale());
+		return h * ((float) UDisplay.getGuiScale() / (SkijaRenderer.devicePixelRatio() * SkijaRenderer.getStandardGuiScale()));
 	}
 
 	@Override

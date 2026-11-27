@@ -44,14 +44,14 @@ public class PotionEffectsHUD extends LucentHUD {
 		List<String> lines = getLines(true);
 		float maxW = 50;
 		for (String line : lines) maxW = Math.max(maxW, mc.font.width(line));
-		return maxW * ((float) UDisplay.getGuiScale() / SkijaRenderer.getStandardGuiScale());
+		return maxW * ((float) UDisplay.getGuiScale() / (SkijaRenderer.devicePixelRatio() * SkijaRenderer.getStandardGuiScale()));
 	}
 
 	@Override
 	public float getPreviewHeight() {
 		List<String> lines = getLines(true);
 		float h = lines.isEmpty() ? 10 : lines.size() * 10;
-		return h * ((float) UDisplay.getGuiScale() / SkijaRenderer.getStandardGuiScale());
+		return h * ((float) UDisplay.getGuiScale() / (SkijaRenderer.devicePixelRatio() * SkijaRenderer.getStandardGuiScale()));
 	}
 
 	@Override

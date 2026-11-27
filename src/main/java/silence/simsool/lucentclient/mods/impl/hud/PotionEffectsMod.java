@@ -15,7 +15,9 @@ public class PotionEffectsMod extends Mod {
 				"lucent.config.lucentclient.potioneffectsmod.general.name", "lucent.config.lucentclient.potioneffectsmod.general.description",
 				LucentCategory.HUB,
 				"potion, effect, status",
-				LucentClientUtils.getModIcon("potion_effects")
+				LucentClientUtils.getModIcon("potion_effects"),
+				false,
+				true
 		);
 	}
 

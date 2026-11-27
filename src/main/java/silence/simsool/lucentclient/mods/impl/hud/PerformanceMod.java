@@ -16,7 +16,9 @@ public class PerformanceMod extends Mod {
 				"lucent.config.lucentclient.performancemod.general.name", "lucent.config.lucentclient.performancemod.general.description",
 				LucentCategory.HUB,
 				"performance, fps, tps, ping",
-				LucentClientUtils.getModIcon("performance")
+				LucentClientUtils.getModIcon("performance"),
+				false,
+				true
 		);
 	}
 

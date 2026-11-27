@@ -13,7 +13,9 @@ public class KeystrokesMod extends Mod {
 				"lucent.config.lucentclient.keystrokesmod.general.name", "lucent.config.lucentclient.keystrokesmod.general.description",
 				LucentCategory.HUB,
 				"key, stroke, keyboard, mouse, click",
-				"\uE312"
+				"\uE312",
+				false,
+				true
 		);
 	}
 

@@ -20,7 +20,9 @@ public class PingMod extends Mod {
 				"lucent.config.lucentclient.pingmod.general.name", "lucent.config.lucentclient.pingmod.general.description",
 				LucentCategory.HUB,
 				"ping, latency, server",
-				"\uE202"
+				"\uE202",
+				false,
+				true
 		);
 	}
 

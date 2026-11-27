@@ -16,7 +16,9 @@ public class FPSMod extends Mod {
 				"lucent.config.lucentclient.fpsmod.general.name", "lucent.config.lucentclient.fpsmod.general.description",
 				LucentCategory.HUB,
 				"fps, frames",
-				LucentClientUtils.getModIcon("fps")
+				LucentClientUtils.getModIcon("fps"),
+				false,
+				true
 		);
 	}
 

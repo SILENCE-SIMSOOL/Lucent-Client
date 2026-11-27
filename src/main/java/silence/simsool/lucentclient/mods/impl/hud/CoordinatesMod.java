@@ -17,7 +17,9 @@ public class CoordinatesMod extends Mod {
 				"lucent.config.lucentclient.coordinatesmod.general.name", "lucent.config.lucentclient.coordinatesmod.general.description",
 				LucentCategory.HUB,
 				"location, biome",
-				LucentClientUtils.getModIcon("coordinates")
+				LucentClientUtils.getModIcon("coordinates"),
+				false,
+				true
 		);
 	}
 

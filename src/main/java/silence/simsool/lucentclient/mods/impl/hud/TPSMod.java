@@ -17,7 +17,9 @@ public class TPSMod extends Mod {
 				"lucent.config.lucentclient.tpsmod.general.name", "lucent.config.lucentclient.tpsmod.general.description",
 				LucentCategory.HUB,
 				"tps, tick, server",
-				LucentClientUtils.getModIcon("tps")
+				LucentClientUtils.getModIcon("tps"),
+				false,
+				true
 		);
 	}
 

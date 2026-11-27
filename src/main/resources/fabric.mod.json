@@ -32,7 +32,7 @@
 		"minecraft": "~26.3-",
 		"java": ">=25",
 		"fabric-api": "*",
-		"lucent": ">=1.5.17"
+		"lucent": ">=1.6.1"
 	},
 	"accessWidener": "lucentclient.accesswidener"
 }

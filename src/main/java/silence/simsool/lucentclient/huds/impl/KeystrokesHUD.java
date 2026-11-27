@@ -25,12 +25,12 @@ public class KeystrokesHUD extends LucentHUD {
 
 	@Override
 	public float getPreviewWidth() {
-		return 64 * ((float) UDisplay.getGuiScale() / NVGRenderer.getStandardGuiScale());
+		return 64 * ((float) UDisplay.getGuiScale() / (NVGRenderer.devicePixelRatio() * NVGRenderer.getStandardGuiScale()));
 	}
 
 	@Override
 	public float getPreviewHeight() {
-		return 64 * ((float) UDisplay.getGuiScale() / NVGRenderer.getStandardGuiScale());
+		return 64 * ((float) UDisplay.getGuiScale() / (NVGRenderer.devicePixelRatio() * NVGRenderer.getStandardGuiScale()));
 	}
 
 	@Override

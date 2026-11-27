@@ -21,7 +21,9 @@ public class CPSMod extends Mod {
 				"lucent.config.lucentclient.cpsmod.general.name", "lucent.config.lucentclient.cpsmod.general.description",
 				LucentCategory.HUB,
 				"cps, click",
-				"\uE323"
+				"\uE323",
+				false,
+				true
 		);
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
 			synchronized (leftClicks) {

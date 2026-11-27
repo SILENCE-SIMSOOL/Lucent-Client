@@ -28,7 +28,7 @@ public class ArmorStatusHUD extends LucentHUD {
 
 	@Override
 	public float getPreviewWidth() {
-		return 16 * ((float) UDisplay.getGuiScale() / NVGRenderer.getStandardGuiScale());
+		return 16 * ((float) UDisplay.getGuiScale() / (NVGRenderer.devicePixelRatio() * NVGRenderer.getStandardGuiScale()));
 	}
 
 	@Override
@@ -40,7 +40,7 @@ public class ArmorStatusHUD extends LucentHUD {
 		if (ArmorStatusMod.DisplayBoots) activeSlots++;
 		if (ArmorStatusMod.DisplayMainHand) activeSlots++;
 		if (ArmorStatusMod.DisplayOffHand) activeSlots++;
-		return 18 * activeSlots * ((float) UDisplay.getGuiScale() / NVGRenderer.getStandardGuiScale());
+		return 18 * activeSlots * ((float) UDisplay.getGuiScale() / (NVGRenderer.devicePixelRatio() * NVGRenderer.getStandardGuiScale()));
 	}
 
 	@Override
@@ -63,8 +63,9 @@ public class ArmorStatusHUD extends LucentHUD {
 		float rx = x * sw;
 		float ry = y * sh;
 
-		if (alignment == Align.CENTER) rx -= (getScaledWidth() / 2f);
-		else if (alignment == Align.RIGHT) rx -= getScaledWidth();
+		float scaledW = 16 * scale;
+		if (alignment == Align.CENTER) rx -= (scaledW / 2f);
+		else if (alignment == Align.RIGHT) rx -= scaledW;
 
 		int offset = 0;
 

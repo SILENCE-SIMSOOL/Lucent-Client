@@ -60,14 +60,14 @@ public abstract class AbstractInfoHUD extends LucentHUD {
 		String text = getFormattedText(true);
 		float w = mc.font.width(text);
 		if (isShowBackground()) w += 8;
-		return w * ((float) UDisplay.getGuiScale() / NVGRenderer.getStandardGuiScale());
+		return w * ((float) UDisplay.getGuiScale() / (NVGRenderer.devicePixelRatio() * NVGRenderer.getStandardGuiScale()));
 	}
 
 	@Override
 	public float getPreviewHeight() {
 		float h = 9;
 		if (isShowBackground()) h = 18;
-		return h * ((float) UDisplay.getGuiScale() / NVGRenderer.getStandardGuiScale());
+		return h * ((float) UDisplay.getGuiScale() / (NVGRenderer.devicePixelRatio() * NVGRenderer.getStandardGuiScale()));
 	}
 
 	@Override
